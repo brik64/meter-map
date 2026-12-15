@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+target/
+bin/
+obj/
+/data/raw/
+/data/cache/
