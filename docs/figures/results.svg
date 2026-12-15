@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title">
+<title id="title">What the meter can tell us</title>
+<rect width="1120" height="510" rx="18" fill="#101a26"/>
+<g font-family="Inter, Arial, sans-serif">
+<text x="48" y="50" fill="#ffbf48" font-size="17" font-weight="700" text-anchor="start">BRIK64    /    METER MAP</text>
+<text x="1070" y="50" fill="#adbdcc" font-size="16" font-weight="400" text-anchor="end">SYNTHETIC DATA</text>
+<text x="48" y="101" fill="#f5f8fc" font-size="35" font-weight="600" text-anchor="start">What the meter can tell us</text>
+<path d="M48 131 L1072 131" stroke="#2c3c4d" stroke-width="2"/>
+<text x="48" y="186" fill="#f5f8fc" font-size="21" font-weight="400" text-anchor="start">Known route</text>
+<text x="250" y="186" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">2024-06-10</text>
+<rect x="421" y="168" width="347.8" height="19" rx="5" fill="#ffbf48"/>
+<text x="1070" y="186" fill="#f5f8fc" font-size="22" font-weight="600" text-anchor="end">$9.40</text>
+<text x="48" y="253" fill="#f5f8fc" font-size="21" font-weight="400" text-anchor="start">Rule change</text>
+<text x="250" y="253" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">2025-01-01</text>
+<rect x="421" y="235" width="111" height="19" rx="5" fill="#ffbf48"/>
+<text x="1070" y="253" fill="#f5f8fc" font-size="22" font-weight="600" text-anchor="end">$3.00</text>
+<text x="48" y="320" fill="#f5f8fc" font-size="21" font-weight="400" text-anchor="start">Missing route</text>
+<text x="250" y="320" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">2025-03-01</text>
+<text x="421" y="320" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">No fare calculated</text>
+<text x="1070" y="320" fill="#ffaf86" font-size="22" font-weight="600" text-anchor="end">UNKNOWN</text>
+<text x="48" y="387" fill="#f5f8fc" font-size="21" font-weight="400" text-anchor="start">Holdout</text>
+<text x="250" y="387" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">2025-06-01</text>
+<rect x="421" y="369" width="492.09999999999997" height="19" rx="5" fill="#ffbf48"/>
+<text x="1070" y="387" fill="#f5f8fc" font-size="22" font-weight="600" text-anchor="end">$13.30</text>
+<text x="48" y="470" fill="#adbdcc" font-size="19" font-weight="400" text-anchor="start">USD   /   Bar length represents the total fare. An unknown route has no price.</text>
+</g>
+</svg>
