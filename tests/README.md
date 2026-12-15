@@ -2,4 +2,4 @@
 
 Negative control: A trip with unknown route cannot prove whether it crossed a charging zone.
 
-Required: a passing reference case, a deliberate disagreement, a boundary case and a reserved holdout. Do not mark tests as passing until the evidence exists.
+`node tests/test.mjs` checks source/oracle agreement, exact integer cents, date and zone boundaries, unknown-route refusal and a deliberate oracle disagreement. It does not prove NYC tariff coverage or route reconstruction.

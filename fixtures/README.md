@@ -1,3 +1,3 @@
 # Fixtures
 
-Freeze a minimal reproducible sample and reserve the holdout before tuning. No data bundled.
+`fixtures/cases.json` contains four labelled synthetic cases: a normal trip, a dated boundary, an unknown-route negative control and a reserved holdout. The holdout is never used to choose constants.

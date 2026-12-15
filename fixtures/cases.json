@@ -1,0 +1,6 @@
+[
+  { "id": "normal_known_route", "label": "known route / peak zone", "input": { "date": "2024-06-10", "zone": "A", "miles": 3, "minutes": 10, "congestion": true, "routeKnown": true }, "expected": { "status": "OK", "cents": 940, "rule": "2024-01-01", "zone": "A" } },
+  { "id": "rule_boundary", "label": "new rule begins at midnight", "input": { "date": "2025-01-01", "zone": "B", "miles": 0, "minutes": 0, "congestion": false, "routeKnown": true }, "expected": { "status": "OK", "cents": 300, "rule": "2025-01-01", "zone": "B" } },
+  { "id": "unknown_route", "label": "route geometry absent / negative control", "input": { "date": "2025-03-01", "zone": "A", "miles": 3, "minutes": 10, "congestion": true, "routeKnown": false }, "expected": { "status": "UNKNOWN", "reason": "route geometry is not available" } },
+  { "id": "holdout_peak", "label": "reserved holdout", "input": { "date": "2025-06-01", "zone": "A", "miles": 8, "minutes": 12, "congestion": true, "routeKnown": true }, "expected": { "status": "OK", "cents": 1330, "rule": "2025-01-01", "zone": "A" } }
+]

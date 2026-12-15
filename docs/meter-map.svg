@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Meter Map fare calculation</title><desc id="desc">A dark route diagram showing a synthetic taxi trip crossing zone A and a dated fare rule producing 940 cents.</desc>
+  <rect width="1200" height="560" fill="#0b1320"/><path d="M80 430 C260 120 430 470 620 180 S920 80 1120 330" fill="none" stroke="#54d3ff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="80" cy="430" r="18" fill="#f2a94c"/><circle cx="1120" cy="330" r="18" fill="#9cf6c8"/>
+  <rect x="160" y="72" width="360" height="94" rx="18" fill="#12243a" stroke="#2d5a78"/><text x="190" y="110" fill="#d9f4ff" font-family="Inter,Arial" font-size="24">2024-01-01 rule</text><text x="190" y="145" fill="#8eb2c7" font-family="Inter,Arial" font-size="20">275¢ base · 55¢/mi · 25¢/min</text>
+  <rect x="700" y="370" width="350" height="110" rx="18" fill="#132b2c" stroke="#38b89b"/><text x="735" y="412" fill="#d9fff3" font-family="Inter,Arial" font-size="24">Known route · zone A</text><text x="735" y="450" fill="#9ee4d1" font-family="Inter,Arial" font-size="20">3 mi · 10 min · peak</text>
+  <text x="76" y="510" fill="#8eb2c7" font-family="Inter,Arial" font-size="21">Synthetic fixture · integer cents · unknown geometry stays UNKNOWN</text>
+</svg>

@@ -2,10 +2,12 @@
   "project": "Meter Map",
   "language": "JavaScript",
   "industry": "Urban mobility",
-  "planned_entrypoint": "src/fare.js",
-  "status": "scaffold",
+  "entrypoint": "src/fare.js",
+  "status": "bounded-reference",
   "source": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
   "oracle": "Check dated official rules against sampled trips and independently calculated boundary fixtures.",
   "negative_control": "A trip with unknown route cannot prove whether it crossed a charging zone.",
-  "verification_status": "not_run"
+  "verification_status": "local-reference-tests",
+  "data_policy": "synthetic fixtures only; no passenger or location data bundled",
+  "coverage": "dated integer-cent fare calculation, known/unknown route state, zone boundary and holdout"
 }
