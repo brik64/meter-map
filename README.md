@@ -1,4 +1,4 @@
-![A yellow cab on a rain-soaked Manhattan avenue at dusk](brand/cover.jpg)
+![BRIK64. Fare: $9.40. Route: where? The meter had an answer. The map had a question.](brand/banner.jpg)
 
 # Meter Map
 
@@ -207,7 +207,7 @@ Please do not add real passenger records, GPS traces, credentials, or unlicensed
 A minimal contribution loop is:
 
 ```bash
-git clone --branch review/v0.1.8-reference https://github.com/brik64/meter-map.git
+git clone https://github.com/brik64/meter-map.git
 cd meter-map
 npm test
 ```
@@ -216,7 +216,7 @@ Then inspect the source, fixture, oracle, and protocol together. The repository 
 
 ## Status
 
-The current branch is a private v0.1.8 reference experiment.
+This repository contains the v0.1.8 reference experiment.
 
 - Source/oracle agreement: local, labelled fixtures.
 - Cases: three checks and one reserved holdout.
