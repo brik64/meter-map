@@ -1,5 +1,25 @@
 # Release comparison · meter-map
 
+## v0.1.9 · New circuit representation, unchanged outcomes
+
+[Source revision](https://github.com/brik64/meter-map/tree/f8940ab145c8f42886de19aab3ef39b2e31a70f8) · [Signed CLI](https://github.com/brik64/brik64/releases/tag/v0.1.9) · Profile `js-fare-v1` · Workspace checked 2026-12-16T05:28:25.481Z
+
+We ran the public macOS arm64 CLI on the pinned checkout and validated the same five cases in Workspace. Compared with v0.1.8 on that checkout, all five PCD hashes changed as the decisions moved to monomer circuits with explicit EVA composition. Inputs, expected integers, observed values and verdicts stayed the same. The profile did not gain or lose cases.
+
+| Case | Expected | Observed | CLI | Workspace | PCD SHA-256 |
+| --- | ---: | ---: | --- | --- | --- |
+| `normal_known_route` | 940 | 940 | PASS | PASS | `756c62b83ee5c5e353ed8a990b34dfb54d1416d46ea3b5f4ffaca75364acb9f7` |
+| `rule_boundary` | 300 | 300 | PASS | PASS | `aa083d70cf4f138235da866e23f2f22c41120a0328bae728e83d10c1ea662d09` |
+| `unknown_route` | 0 | 0 | PASS | PASS | `83a72a1b018efc932618c5e225b02929886f41f6b6dc9308f9d49d2fe782970c` |
+| `holdout_peak` | 1330 | 1330 | PASS | PASS | `1f9a53af853833bdd3442ae3e60d1d29cb0bae6bc7a88c0126708d1f90e08974` |
+| `missing_route_flag_reject` | 0 | 940 | REJECT | REJECT | `756c62b83ee5c5e353ed8a990b34dfb54d1416d46ea3b5f4ffaca75364acb9f7` |
+
+All five CLI hashes matched the saved Workspace receipts. Compare cases by source revision, case ID and expectation. Different cases can share the same circuit. A verdict applies only to the tested input. The hosted receipts did not identify a specific engine binary.
+
+- Blueprint SHA-256 `38632454541a39475b3de7cc4d0e0298f7d2705cebe001e984d1461f9dec6bc8`
+- EVA library SHA-256 `2c06ad237836b69859e32369adb4527076d0273a07e75b1ff681721ce02f7a8f`
+- Skipped cases: 0. Files outside the profile: 0.
+
 ## v0.1.8 · first extraction baseline
 
 [Source](https://github.com/brik64/meter-map/tree/7fb068ca18d9520b023dd66e885dc18b937822e2) · [CLI](https://github.com/brik64/brik64/releases/tag/v0.1.8) · profile `js-fare-v1`
