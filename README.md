@@ -214,7 +214,7 @@ The extraction profile is bounded to the fare decision represented by `src/fare.
 
 ## v0.1.8 evidence baseline
 
-The baseline source revision is `7fb068c`, evaluated with CLI v0.1.8 and the `js-fare-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT for a missing-route expectation. The independent JavaScript oracle and the Workspace run are part of the release evidence linked from the [v0.1.8 release](https://github.com/brik64/brik64/releases/tag/v0.1.8).
+The baseline source revision is `7fb068c`, evaluated with CLI v0.1.8 and the `js-fare-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT for a missing-route expectation. See the [per-case results and PCD hashes](docs/RELEASE-COMPARISON.md).
 
 For each future version, record the source revision, CLI and engine versions, profile name, fixture and source hashes, every PCD hash, expected and observed values, verdicts, skipped cases and the comparison with the previous baseline. If the result is unchanged, record that explicitly. If extraction improves or a case becomes unsupported, record the change and its reason.
 
