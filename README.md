@@ -4,7 +4,7 @@
 
 **JavaScript · urban mobility · bounded reference experiment**
 
-[Run the experiment](#contributing) · [Test cases](fixtures/cases.json) · [Protocol](docs/PROTOCOL.md) · [Silent Errors](https://github.com/brik64/silent-errors-ai-science) · [BRIK64](https://brik64.tech/)
+[Run the experiment](#fork-and-experiment) · [Test cases](fixtures/cases.json) · [Protocol](docs/PROTOCOL.md) · [Silent Errors](https://github.com/brik64/silent-errors-ai-science) · [BRIK64](https://brik64.tech/)
 
 Meter Map asks a small question with consequences that are easy to miss: when a fare rule depends on a date, a zone, a route, and a clock, what should a program say when one of those facts is missing?
 
@@ -196,23 +196,43 @@ For a source change, record:
 
 The project protocol in [`docs/PROTOCOL.md`](docs/PROTOCOL.md) keeps unresolved obligations in the denominator. It asks future runs to pin the runtime, source, input hashes, tolerances, observable obligations, and CLI or engine versions. It also keeps external data, `BigInt`, and broader JavaScript coverage as separate profiles instead of silently expanding the claim.
 
-## Contributing
+## Inspect with BRIK64 CLI v0.1.8
 
-Contributions are welcome when they preserve the experiment’s boundaries.
-
-Good contributions include a new labelled fixture, an independently computed expectation, a negative control, a clearer provenance record, or a source change accompanied by an updated reference and evidence note. A proposed change should explain whether it changes the protocol, the source semantics, or only the presentation.
-
-Please do not add real passenger records, GPS traces, credentials, or unlicensed datasets. Do not convert an `UNKNOWN` result to a guessed fare to make a chart look complete. Do not add a PCD by hand and describe it as generated. If a contribution broadens the source profile, give it a new profile name and new tests.
-
-A minimal contribution loop is:
+The supported BRIK64 v0.1.8 profile can extract the reviewed fare decision from this repository:
 
 ```bash
-git clone https://github.com/brik64/meter-map.git
-cd meter-map
+brik64 extract . --out ../meter-map-blueprint
+```
+
+Open the generated Markdown, Mermaid and JSON views in the output directory. Add `--validate` when you want the closed PCD cases checked by the hosted validator:
+
+```bash
+brik64 extract . --out ../meter-map-blueprint --validate
+```
+
+The extraction profile is bounded to the fare decision represented by `src/fare.js`. It does not claim general JavaScript coverage or a complete transport system. Workspace is the preferred place to review the visual Blueprint. The v0.1.9 review contract uses Markdown, Mermaid and JSON as its agent-facing outputs.
+
+## v0.1.8 evidence baseline
+
+The baseline source revision is `7fb068c`, evaluated with CLI v0.1.8 and the `js-fare-v1` profile. The run produced five PCD cases: four PASS cases and one deliberate REJECT for a missing-route expectation. The independent JavaScript oracle and the Workspace run are part of the release evidence linked from the [v0.1.8 release](https://github.com/brik64/brik64/releases/tag/v0.1.8).
+
+For each future version, record the source revision, CLI and engine versions, profile name, fixture and source hashes, every PCD hash, expected and observed values, verdicts, skipped cases and the comparison with the previous baseline. If the result is unchanged, record that explicitly. If extraction improves or a case becomes unsupported, record the change and its reason.
+
+## Fork and experiment
+
+This repository is a bounded reference for learning, comparison and Logic Blueprint experiments. Fork it freely and keep your own research branch. The project does not run an open collaboration programme or promise to merge upstream changes.
+
+A clean local run is:
+
+```bash
 npm test
 ```
 
-Then inspect the source, fixture, oracle, and protocol together. The repository is small enough that the complete decision path should fit in one review.
+When a fork changes the source, fixture, oracle or protocol, record the commit, runtime, fixture hash, expected results and observed results. Keep the negative controls and reserved holdout visible. Do not add passenger data, credentials, operational telemetry, unlicensed material or hand-written PCDs described as generated.
+
+Useful fork experiments include adding a labelled boundary case, writing an independent oracle, comparing a new CLI extraction profile, or testing how a change affects the `UNKNOWN` route state. A broader JavaScript claim requires a new profile and new evidence. An upstream pull request is optional and may be declined when it falls outside this narrow reference scope.
+
+For AI-assisted changes, review the complete diff and run the local command before drawing a conclusion. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the repository rules and [SECURITY.md](SECURITY.md) for private reports.
 
 ## Status
 
@@ -229,7 +249,7 @@ This status is intentionally narrower than a production claim. Reproducibility i
 
 ## License and acknowledgements
 
-This review branch has no standalone license file. Check permissions before reusing fixtures or visuals. The diagrams and fixture descriptions are authored for this experiment. If a future revision adds external material, its source, licence, retrieval date, and hash belong in the repository.
+Source, documentation and synthetic fixtures in this repository are available under the [Apache License 2.0](LICENSE), except for separately credited third-party material. The field photograph and cover are authored illustrations. If a future revision adds external material, its source, licence, retrieval date and hash belong in the repository.
 
 Meter Map is one small route into the larger BRIK64 question: when software makes a decision, can another engineer see what the decision meant, rebuild the artifact, and tell where the evidence stops?
 
